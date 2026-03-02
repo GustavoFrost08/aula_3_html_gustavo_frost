@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-br">
+   <head> <!--Passagem de metadados e não aparece pro usuário-->
+       <meta charset="utf-8">
+       <meta name="Viewport" content="width=devide-width, initial-scale=1"> <!--ajusta o tamanho certo para pc, tablet e celular-->
+       <title>Site do Batman</title> 
+    <style>
+        *{
+            box-sizing:border-box;
+        }
+
+        body{
+            margin:0;
+            background-color: rgb(0, 0, 0);
+            color: rgb(255, 255, 255);
+           font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+           line-height: 1.5;
+           font-weight: bold;
+        }
+
+        .container{
+            width: 900px;
+            margin: 0 auto;
+            padding: 10px;
+        }
+
+        .box{
+            background: rgba(0, 0, 0, 0.75);
+            border: 3px solid rgba(251, 255, 0, 0.75);
+            border-radius: 12px;
+            padding: 14px;
+            margin-bottom: 12px;
+        }
+
+        h1,h2 {
+            color: rgb(238, 255, 0.75);
+            margin:0 0 8px
+        }
+
+        .bat-img{
+            border-radius: 12px;
+            border:3px solid rgb(238, 255, 0.75);
+            width:220px;
+            height:120px;
+        }
+
+        .subtitulo{
+            margin: 0;
+            color: #000000        
+        }
+
+        p {
+            color:black;
+            background: #fffb00;
+            border-radius: 8px;
+        }
+
+        #cabecalho{
+            border-left: 8px solid rgb(238, 255, 0.75);
+        }
+
+        .nav{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+            flex-wrap: nowrap;
+        }
+
+        .nav-link{
+            display: inline-block;
+            text-decoration: none;
+            color: black;
+            background: rgb(238, 255, 0.75);
+            padding: 8px 10px;
+            border-radius: 10px;
+            font-weight: 700;
+        }
+
+        .nav-link:hover{
+            background: rgb(197, 209, 23)
+        }
+
+        .gallery{
+            width:920px;
+            display: flex;
+            gap:30px;
+            flex-wrap:nowrap;
+        }
+
+        footer p{
+            color: rgb(0, 0, 0);
+        }
+
+        .link {
+            color: black;
+            text-decoration: none;
+            background: rgb(238, 255, 0.75);
+            border-radius: 10px;
+            padding: 8px 10px;
+            font-weight: 700;
+        }
+
+        .link:hover{
+            background: rgb(197, 209, 23);
+        }
+    </style>
+   </head>
+<body id="topo">
+    <div class="container" id="pagina">
+        <header class="box" id="cabecalho">
+            <div class="header-interno">
+                <h1 class="titulo">Site do Batma</h1>
+                <p class="subtitulo">
+                    Gothan City: <strong>vigilância</strong>, <em>estratégia</em> e tecnologia.
+                </p>
+            </div>
+        </header>
+        <nav class="box" id="menu">
+            <ul class="nav">
+                <li><a class="nav-link" href="#apresentacao">Quem é?</a></li>
+                <li><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li><a class="nav-link" href="#rodapé">Rodapé</a></li>
+            </ul>
+        </nav>
+
+        <main id="conteudo">
+            <section class="box" id="apresentacao">
+                <h2>Quem é o Batma?</h2>
+                <p>
+                    Batma(Bruce Willis) é um presonagem da DC Comics e atua como padeiro(sem ngm ter pedido à ele),
+                    ele <strong>treina legao</strong>, <em>demais mesmo</em> e tem dinheiro <em>mto dinheiro</em>.
+                </p>
+                <p>
+                    Em várias histórias, gotham representa problemas sociais: desigualdade, corrupção e violência urbana.
+                    Alguns quadrinhos usam o Batman como forma de <strong>crítica social</strong>,
+                     mostrando comofalhas nas instituições, 
+                    interesses econômicos e autoritarismo afetam principalmente quem tem menos direitos e oportunidades.
+                </p>
+            </section>
+            <section class="box" id="galeria">
+                <h2>Galeria</h2>
+                <div class="gallery" id="galeria-imagens">
+                    <img class="bat-img" src="batma1.jfif" alt="batma 1">
+                     <img class="bat-img" src="batma2.jfif" alt="batma 1">
+                      <img class="bat-img" src="batma 3.jfif" alt="batma 1">
+                </div>
+            </section>
+        </main>
+
+        <footer class="box" id="rodape">
+            <p>
+                <a class="link" href="#topo">Topo</a>
+                <p>
+                    Exemplo de website parra treino de HTML e CSS.
+                </p>
+            </p>
+
+        </footer>
+    </div>
+</body>
+</html>
